@@ -1,0 +1,6 @@
+[run]
+# SQLAlchemy async 內部使用 greenlet,少了這行 coverage 會漏算 await 之後的行
+concurrency = greenlet,thread
+
+[report]
+show_missing = True

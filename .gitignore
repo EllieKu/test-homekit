@@ -1,0 +1,27 @@
+# Python
+backend/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# 資料庫(本地開發資料)
+backend/*.db
+backend/*.db-*
+backend/*.db.bak
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# 環境設定(含機密)
+.env
+.env.*
+!.env.example
+
+# 編輯器 / 系統
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
